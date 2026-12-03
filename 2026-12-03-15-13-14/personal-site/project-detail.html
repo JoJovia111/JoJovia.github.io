@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fafafa">
+  <title>项目详情 · 周文慧</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner container">
+      <a class="brand" href="index.html#hero" aria-label="周文慧 · 返回首页">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span>周文慧<span class="brand__en">ZHOU WENHUI</span></span>
+      </a>
+
+      <nav class="nav" aria-label="主导航">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html#about">关于</a></li>
+          <li><a class="nav__link" href="index.html#education">教育</a></li>
+          <li><a class="nav__link" href="index.html#experience">实习</a></li>
+          <li><a class="nav__link" href="index.html#projects">项目</a></li>
+          <li><a class="nav__link" href="index.html#honors">荣誉</a></li>
+          <li><a class="nav__link" href="index.html#skills">技能</a></li>
+          <li><a class="nav__link" href="index.html#contact">联系</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--ghost btn--sm header__resume" href="assets/docs/zhouwenhui-resume.pdf" download>下载简历</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navPanel">
+          <span class="nav-toggle__bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav-panel" id="navPanel" aria-label="移动端导航" hidden>
+      <a class="nav-panel__link" href="index.html#about">关于</a>
+      <a class="nav-panel__link" href="index.html#education">教育</a>
+      <a class="nav-panel__link" href="index.html#experience">实习</a>
+      <a class="nav-panel__link" href="index.html#projects">项目</a>
+      <a class="nav-panel__link" href="index.html#honors">荣誉</a>
+      <a class="nav-panel__link" href="index.html#skills">技能</a>
+      <a class="nav-panel__link" href="index.html#contact">联系</a>
+      <a class="nav-panel__link" href="assets/docs/zhouwenhui-resume.pdf" download>下载简历</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="detail-hero">
+      <div class="container">
+        <a class="detail-hero__back" href="index.html#projects">
+          <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M11 7H3M7 3L3 7l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          返回项目列表
+        </a>
+        <div id="detailHead"></div>
+        <div class="detail-meta" id="detailMeta"></div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="detail-body">
+        <div id="detailBody"></div>
+        <aside class="detail-body__aside" id="detailAside"></aside>
+      </div>
+      <nav class="detail-nav" id="detailNav" aria-label="项目切换"></nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <div>
+          <strong>周文慧</strong>
+          <span>© <span id="year">2026</span> · 兰州大学金融硕士</span>
+        </div>
+      </div>
+      <nav class="site-footer__links" aria-label="页脚导航">
+        <a href="index.html#about">关于</a>
+        <a href="index.html#projects">项目</a>
+        <a href="index.html#honors">荣誉</a>
+        <a href="index.html#skills">技能</a>
+        <a href="index.html#contact">联系</a>
+      </nav>
+      <div class="site-footer__meta">
+        <a href="mailto:zhouwh2024@lzu.edu.cn">邮箱</a>
+        <a href="assets/docs/zhouwenhui-resume.pdf" download>简历 PDF</a>
+        <a class="back-to-top" href="index.html#hero">回到顶部
+          <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M6 10V2M2.5 5.5L6 2l3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/project.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
